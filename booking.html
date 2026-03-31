@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — МурМяу Café</title>
+  <meta name="description" content="Онлайн-бронирование столика в котокафе МурМяу.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/png" href="assets/images/favicon-32.png">
+  <link rel="shortcut icon" href="assets/images/favicon-32.png">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="МурМяу Café"><img class="logo-mark" src="assets/images/logo-cat.png" alt="Логотип МурМяу Café"><span><strong>МурМяу</strong><small>Café Minsk</small></span></a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger><span></span><span></span><span></span></button>
+      <nav class="main-nav" data-nav>
+        <a href="index.html">Главная</a>
+        <a href="cats.html">Котики</a>
+        <a href="menu.html">Меню</a>
+        <a href="events.html">События</a>
+        <a class="active" href="booking.html">Бронирование</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container narrow reveal">
+        <p class="eyebrow">Онлайн-форма</p>
+        <h1>Забронируйте столик за пару минут</h1>
+        <p class="lead">Форма работает на стороне клиента: данные сохраняются в браузере, а после отправки показывается подтверждение. Это удобно для демонстрации и учебного проекта.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-layout">
+        <form class="booking-form reveal" id="bookingForm">
+          <label>
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Ваше имя" required>
+          </label>
+          <label>
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+375 (__) ___-__-__" required>
+          </label>
+          <label>
+            <span>Дата</span>
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            <span>Время</span>
+            <input type="time" name="time" required>
+          </label>
+          <label>
+            <span>Количество гостей</span>
+            <select name="guests" required>
+              <option value="">Выберите</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5+</option>
+            </select>
+          </label>
+          <label>
+            <span>Комментарий</span>
+            <textarea name="comment" rows="5" placeholder="Например: хотим место у окна"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь с правилами посещения котокафе.</p>
+          <div class="form-message" id="formMessage" aria-live="polite"></div>
+        </form>
+
+        <aside class="booking-info reveal delay-1">
+          <h2>Как это работает</h2>
+          <ul class="rules-list">
+            <li>Бронирование рекомендуется на вечер и выходные.</li>
+            <li>Для мероприятий и компаний от 5 человек лучше написать заранее.</li>
+            <li>При опоздании более чем на 20 минут бронь может быть отменена.</li>
+          </ul>
+          <div class="mini-card">
+            <strong>Часы работы</strong>
+            <span>Ежедневно: 10:00–22:00</span>
+          </div>
+          <div class="mini-card">
+            <strong>Телефон</strong>
+            <span>+375 (29) 111-22-33</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom single-line"><span>© 2026 МурМяу Café</span><a href="index.html">На главную</a></div>
+  </footer>
+</body>
+</html>

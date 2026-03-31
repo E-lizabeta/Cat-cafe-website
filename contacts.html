@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — МурМяу Café</title>
+  <meta name="description" content="Контакты и карта котокафе МурМяу в Минске.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/png" href="assets/images/favicon-32.png">
+  <link rel="shortcut icon" href="assets/images/favicon-32.png">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="МурМяу Café"><img class="logo-mark" src="assets/images/logo-cat.png" alt="Логотип МурМяу Café"><span><strong>МурМяу</strong><small>Café Minsk</small></span></a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger><span></span><span></span><span></span></button>
+      <nav class="main-nav" data-nav>
+        <a href="index.html">Главная</a>
+        <a href="cats.html">Котики</a>
+        <a href="menu.html">Меню</a>
+        <a href="events.html">События</a>
+        <a href="booking.html">Бронирование</a>
+        <a class="active" href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero soft-section">
+      <div class="container narrow reveal">
+        <p class="eyebrow">Контакты</p>
+        <h1>Заходите в гости в центре Минска</h1>
+        <p class="lead">Нас легко найти, а ещё проще — забронировать столик онлайн и прийти в заранее удобное время.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-page-grid">
+        <div class="contact-card reveal">
+          <h2>Адрес и связь</h2>
+          <ul class="contact-list">
+            <li><strong>Адрес:</strong> ул. Интернациональная, 12, Минск</li>
+            <li><strong>Телефон:</strong> <a href="tel:+375291112233">+375 (29) 111-22-33</a></li>
+            <li><strong>Email:</strong> <a href="mailto:hello@murmyau.by">hello@murmyau.by</a></li>
+            <li><strong>Время работы:</strong> ежедневно 10:00–22:00</li>
+          </ul>
+          <div class="contact-actions left">
+            <a class="btn btn-primary" href="booking.html">Забронировать столик</a>
+          </div>
+        </div>
+        <div class="map-card reveal delay-1">
+          <iframe title="Карта расположения котокафе" src="https://www.openstreetmap.org/export/embed.html?bbox=27.543%2C53.899%2C27.570%2C53.910&amp;layer=mapnik" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom single-line"><span>© 2026 МурМяу Café</span><a href="mailto:hello@murmyau.by">Написать нам</a></div>
+  </footer>
+</body>
+</html>
